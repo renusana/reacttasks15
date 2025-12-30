@@ -1,0 +1,80 @@
+/* Task 4: CSS styling with portals */
+
+.portal-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.portal-box {
+    background: #222;
+    color: white;
+    padding: 10px;
+}
+
+.overlay {
+    position: relative;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: rgb(70, 142, 224);
+    padding: 30px;
+    border-radius: 10px;
+    color: greenyellow;
+}
+
+.tooltip {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: black;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.animated-box {
+    background: purple;
+    color: white;
+    padding: 20px;
+    animation: pop .5s ease;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+.ref-box {
+    background: teal;
+    padding: 10px;
+    color: #fff;
+}
+
+.portal-form input {
+    padding: 8px;
+}
+
+.multi {
+    color: red;
+}
+
+.two {
+    color: blue;
+}
+
+button {
+    background-color: green;
+    color: white;
+}
